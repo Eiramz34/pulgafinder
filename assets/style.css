@@ -146,3 +146,4 @@ label.check input{width:auto;margin:0}
 .d.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .statesec{margin:22px 0 0}
 .note{font-size:14px;color:var(--muted)}
+.wk{list-style:none;padding-left:0}.wk li{margin:8px 0;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px}

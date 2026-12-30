@@ -1,0 +1,28 @@
+# PulgaFinder
+
+> Independent bilingual (English and Spanish) directory of flea markets, swap meets, trade days and pulgas, starting with Texas. It lists 50 markets in 39 Texas cities with days, hours, entry and parking fees, food, and booth prices for vendors. Every market comes from its own website or official page, links to it, and shows the date it was checked.
+
+PulgaFinder es un directorio de pulgas, swap meets y mercados, empezando por Texas, en inglés y español.
+
+## What the site covers
+- Flea markets and pulgas across Texas, including the Rio Grande Valley, San Antonio, Houston, Austin and Dallas–Fort Worth
+- Market days and hours, entry and parking fees, and booth information for vendors
+- Markets can't pay to change what the site says about them
+
+## Browse
+- All Texas markets: https://pulgafinder.com/tx/
+- Markets open this weekend: https://pulgafinder.com/open-this-weekend/
+- Home: https://pulgafinder.com/
+
+## For vendors
+- How to sell at a flea market in Texas: https://pulgafinder.com/vendor-guide/
+- Request a booth: https://pulgafinder.com/booth-request/
+
+## Spanish
+- Inicio: https://pulgafinder.com/es/
+- Pulgas abiertas este fin de semana: https://pulgafinder.com/es/abierto-este-fin-de-semana/
+
+## Contact
+- Email: enm.brands@gmail.com
+- Add or update a market: https://pulgafinder.com/add-your-market/
+- About: https://pulgafinder.com/about/
