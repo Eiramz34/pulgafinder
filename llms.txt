@@ -26,3 +26,6 @@ PulgaFinder es un directorio de pulgas, swap meets y mercados, empezando por Tex
 - Email: enm.brands@gmail.com
 - Add or update a market: https://pulgafinder.com/add-your-market/
 - About: https://pulgafinder.com/about/
+
+## Planning kit
+- [Flea Market Vendor Starter Kit](https://pulgafinder.com/flea-market-vendor-kit/): $19 download, English + Spanish PDFs and a spreadsheet. Spanish page: https://pulgafinder.com/es/kit-para-vender-en-la-pulga/
